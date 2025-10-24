@@ -1,0 +1,43 @@
+{
+  "name": "Cherry Lounge",
+  "category": "Bar & Lounge",
+  "address": {
+    "street": "Waidmannsluster Damm 175",
+    "city": "Berlin",
+    "postal_code": "13469",
+    "country": "Deutschland",
+    "full": "Waidmannsluster Damm 175, 13469 Berlin, Deutschland"
+  },
+  "contact": {
+    "phone": "+49 176 23592631",
+    "phone_display": "+49 176 23592631",
+    "email": "info@cherry-lounge.de"
+  },
+  "hours": {
+    "monday": "16:00 - 02:00",
+    "tuesday": "16:00 - 02:00",
+    "wednesday": "16:00 - 02:00",
+    "thursday": "16:00 - 03:00",
+    "friday": "16:00 - 04:00",
+    "saturday": "16:00 - 04:00",
+    "sunday": "16:00 - 02:00"
+  },
+  "description": "Cherry Lounge ist eine stilvolle Bar und Lounge im Herzen von Berlin-Reinickendorf. Genießen Sie entspannte Atmosphäre, erlesene Getränke und herzlichen Service in modernem Ambiente.",
+  "features": [
+    "Cocktail Bar",
+    "Lounge Atmosphere",
+    "Modern Interior",
+    "Weekend Events",
+    "Private Events",
+    "Outdoor Seating"
+  ],
+  "social_media": {
+    "facebook": "https://www.facebook.com/CherryLoungeBarBerlin/",
+    "instagram": "",
+    "tripadvisor": ""
+  },
+  "maps": {
+    "google_place_id": "ChIJJao_TjBVqEcR0IR01mAWim8",
+    "embed_url": "https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=place_id:ChIJJao_TjBVqEcR0IR01mAWim8"
+  }
+}

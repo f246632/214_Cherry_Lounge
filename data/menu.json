@@ -1,0 +1,41 @@
+{
+  "categories": [
+    {
+      "name": "Cocktails",
+      "items": [
+        {"name": "Cherry Martini", "description": "Hausspecialität mit Vodka, Kirschlikör und frischen Kirschen", "price": "9.50"},
+        {"name": "Moscow Mule", "description": "Vodka, Ginger Beer, Limette", "price": "8.50"},
+        {"name": "Mojito", "description": "Rum, frische Minze, Limette, Soda", "price": "8.50"},
+        {"name": "Aperol Spritz", "description": "Aperol, Prosecco, Soda", "price": "7.50"},
+        {"name": "Long Island Iced Tea", "description": "Vodka, Rum, Gin, Tequila, Triple Sec", "price": "9.50"}
+      ]
+    },
+    {
+      "name": "Spirituosen",
+      "items": [
+        {"name": "Vodka", "description": "0.02l", "price": "4.00"},
+        {"name": "Gin", "description": "0.02l", "price": "4.50"},
+        {"name": "Whisky", "description": "0.02l", "price": "5.00"},
+        {"name": "Rum", "description": "0.02l", "price": "4.50"}
+      ]
+    },
+    {
+      "name": "Bier & Wein",
+      "items": [
+        {"name": "Pilsner", "description": "0.33l", "price": "3.50"},
+        {"name": "Weißwein", "description": "0.2l", "price": "5.00"},
+        {"name": "Rotwein", "description": "0.2l", "price": "5.00"},
+        {"name": "Prosecco", "description": "0.1l", "price": "4.50"}
+      ]
+    },
+    {
+      "name": "Alkoholfrei",
+      "items": [
+        {"name": "Cola / Fanta / Sprite", "description": "0.33l", "price": "3.00"},
+        {"name": "Apfelsaft", "description": "0.33l", "price": "3.00"},
+        {"name": "Wasser", "description": "0.33l", "price": "2.50"},
+        {"name": "Red Bull", "description": "0.25l", "price": "3.50"}
+      ]
+    }
+  ]
+}
